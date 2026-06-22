@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pydantic[email]
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+fastapi-mail
+cloudinary
+slowapi
+python-dotenv
+bcrypt==3.2.2
